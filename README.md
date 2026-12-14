@@ -39,3 +39,12 @@ This project demonstrates effective use of SQL for data extraction alongside Pyt
 - Utilize Python’s data visualization tools to illustrate trends and support data-driven insights.
 
 
+
+
+---
+
+## How to run
+
+1. Install the libraries: `pip install pandas numpy matplotlib`
+2. The notebook reads `hospital_patient_records.csv` from the same folder. That file is committed here as a 10-row sample built from `hospital patient.txt`, so the notebook runs as-is. Point the read cell at your own export to reproduce the analysis on the full dataset.
+3. For the SQL side, create the table with the DDL at the top of `hospital patient.txt`, load the rows, then run `Hospital patient (SQL).sql` against MySQL.
